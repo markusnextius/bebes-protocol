@@ -1,0 +1,9 @@
+Bebes
+Copyright 2026 Bebes contributors
+
+Original code is available under Apache License 2.0. The license does not
+grant rights to use the Bebes trademarks to imply endorsement. Third-party
+components retain their respective licenses. The client includes jsQR and
+Go dependencies, including Xray-core under MPL 2.0. See android/assets/qr
+and android/assets/licenses in the client distribution for notices and
+links to the corresponding source versions.

@@ -1,0 +1,12 @@
+/releases/
+/android/build/
+/ios/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.jks
+*.p12
+*.mobileprovision
+*.link
+*.key
+.DS_Store
