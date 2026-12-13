@@ -1,5 +1,9 @@
 # Bebes Protocol
 
+**[Linux amd64 & arm64 · 0.4.0 beta 1](https://github.com/markusnextius/bebes-protocol/releases/download/v0.4.0-beta.1/Bebes-Protocol-Linux-0.4.0.tar.gz)** · [Release notes and checksums](https://github.com/markusnextius/bebes-protocol/releases/tag/v0.4.0-beta.1) · [Android client](https://github.com/markusnextius/bebes-client-android/releases/tag/v0.4.0-beta.1)
+
+For testing on an isolated Linux host. The 12-session QUIC check was a local test. Production capacity is unverified.
+
 Bebes/1 transports IPv4 packets over a TLS channel. This developer preview includes a Linux gateway and a command-line client. There is no public relay or shared access key in this release.
 
 ## Build and verification
